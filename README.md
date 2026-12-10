@@ -1,53 +1,103 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Souhail Elfahi</h1>
+<img src="assets/header.svg" width="100%" alt="Souhail Elfahi. Data Scientist, aspiring AI Engineer. Econometrician by training, quantum computing enthusiast.">
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art night desk" width="100%" />
 
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+<img src="assets/h-about.svg" width="100%" alt="About me">
 
-## 📊 GitHub Stats & Trophies
+I build models that have to survive contact with real data. I came to data science through econometrics, so before I ask how well a model predicts, I ask what it actually identifies, where its uncertainty sits and what breaks when the assumptions do.
+
+Today I am in an M2 Data Science for Economics at Université de Lille, working across machine learning, deep learning in PyTorch, big data on PySpark and Databricks, and causal inference. Where I am heading is AI engineering: taking models out of notebooks and into systems people use. On the side I am deep into quantum computing, especially what quantum algorithms could do for Monte Carlo estimation and optimisation, two things I already use every week.
+
+```python
+souhail = {
+    "role":       "Data Scientist, aspiring AI Engineer",
+    "education":  ["M2 Data Science for Economics, Lille", "M1 Applied Econometrics, Lille",
+                   "Engineering programme, IAV Hassan II, Rabat"],
+    "ml_ai":      ["scikit-learn", "PyTorch", "gradient boosting", "regularised regression", "NLP basics"],
+    "econometrics": ["GLMs", "IV / 2SLS", "GMM", "VAR / VECM", "GARCH", "Monte Carlo", "Oaxaca-Blinder"],
+    "big_data":   ["PySpark", "Databricks", "Hadoop", "BigQuery", "dbt", "DuckDB"],
+    "curious_about": ["quantum machine learning", "quantum Monte Carlo", "LLM agents"],
+    "available":  "6-month internship, January 2027",
+}
+```
+
+<img src="assets/h-work.svg" width="100%" alt="Selected work">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Pay gap: signal or noise?](https://github.com/souhail-elfahi/pay-gap-signal-or-noise)**<br>
+<sub>`Python` `R` `Monte Carlo` `Oaxaca-Blinder` `Apps Script`</sub>
+
+A simulation engine that tests whether an observed 5 % gender pay gap is real or noise under the EU pay transparency directive. With no true gap, chance alone crosses the line in 28 % of 6-person teams. Ships with a three-state decision rule, a Google Sheets tool and a [live demo](https://souhail-elfahi.github.io/pay-gap-signal-or-noise/).
+
+</td>
+<td width="50%" valign="top">
+
+**[freMTPL2 insurance pricing](https://github.com/souhail-elfahi/fremtpl2-insurance)**<br>
+<sub>`SQL` `dbt` `DuckDB` `Poisson GLM` `Gamma GLM` `Python`</sub>
+
+End-to-end pricing on 678,013 motor policies: a dbt + DuckDB pipeline with 14 data tests, frequency and severity GLMs, Lorenz and Gini evaluation over 20 resampled splits, and a logit that rejects MCAR for the 26.8 % of claims with no recorded amount.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Why cross-validated LASSO misses the true model](https://github.com/souhail-elfahi/lasso-ridge-monte-carlo)**<br>
+<sub>`R` `glmnet` `Monte Carlo` `high-dimensional stats`</sub>
+
+M1 thesis. 14 data-generating designs, 400 replications each, Ridge vs LASSO vs OLS vs oracle. LASSO keeps every relevant variable but recovers the exact true model in only 3 to 9 % of samples, because cross-validation optimises prediction, not identification.
+
+</td>
+<td width="50%" valign="top">
+
+**[StageHunt](https://github.com/souhail-elfahi/stagehunt)**<br>
+<sub>`Python` `Apify` `Google Sheets API` `Telegram` `pytest`</sub>
+
+An automated job-intelligence pipeline running five times a day: multi-source scraping, fuzzy deduplication across LinkedIn and Indeed, a 0 to 100 fit score per offer, a Google Sheets cockpit and Telegram alerts. Built with an agentic workflow in Claude Code.
+
+</td>
+</tr>
+</table>
+
+<img src="assets/h-stack.svg" width="100%" alt="Stack">
+
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=souhail-elfahi"><img src="https://www.gitskins.com/api/section/stats?username=souhail-elfahi&theme=github-dark&mode=dark" alt="souhail-elfahi's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=souhail-elfahi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="souhail-elfahi's GitHub Streak"  />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="PySpark" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/duckdb/duckdb-original.svg" alt="DuckDB" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud / BigQuery" width="44" height="44" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="44" height="44" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=souhail-elfahi&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+| | |
+|---|---|
+| **Machine learning & AI** | scikit-learn, PyTorch, gradient boosting, Ridge / LASSO, logistic models, model evaluation (AUC, Lorenz / Gini, calibration) |
+| **Econometrics & statistics** | GLMs, IV / 2SLS, GMM, SUR, robust standard errors, VAR / VECM / TVAR, ARIMA, GARCH, VaR, bootstrap, Monte Carlo simulation |
+| **Data engineering** | SQL, dbt, DuckDB, BigQuery, PySpark, Databricks, Hadoop |
+| **BI & tooling** | Power BI, Dataiku, SAS, Google Apps Script, Git, pytest |
+
+<img src="assets/h-activity.svg" width="100%" alt="Activity">
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=souhail-elfahi&theme=github-dark&mode=dark" alt="Souhail Elfahi's GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=souhail-elfahi&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7EE787&fire=79C0FF&currStreakLabel=79C0FF&cache_seconds=86400" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=souhail-elfahi&theme=github-dark&mode=dark" alt="souhail-elfahi's Activity Graph" />
+  <img height="260" src="https://www.gitskins.com/api/section/heatmap?username=souhail-elfahi&theme=github-dark&mode=dark" alt="Contribution heatmap" />
 </p>
 
-## 🛠️ Languages & Tools
+<img src="assets/h-contact.svg" width="100%" alt="Contact">
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Souhail%20Elfahi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Souhail Elfahi</sub></p>
-
-<p align="center"><sub>Souhail Elfahi · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=souhail-elfahi">GitSkins</a></sub></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/souhail-elfahi"><img src="https://img.shields.io/badge/LinkedIn-souhail--elfahi-0D1117?style=for-the-badge&logo=linkedin&logoColor=79C0FF&labelColor=161B22" alt="LinkedIn"></a>
+  <a href="https://github.com/souhail-elfahi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-repositories-0D1117?style=for-the-badge&logo=github&logoColor=7EE787&labelColor=161B22" alt="Repositories"></a>
+</p>
